@@ -5,7 +5,7 @@
   "license": "MIT",
   "type": "module",
   "bin": {
-    "startupfundingtracker-mcp": "./bin/cli.mjs"
+    "startupfundingtracker-mcp": "bin/cli.mjs"
   },
   "files": [
     "bin/",
@@ -28,6 +28,6 @@
   "homepage": "https://startupfundingtracker.com/docs/api",
   "repository": {
     "type": "git",
-    "url": "https://github.com/fosbu/startupfundingtracker-mcp.git"
+    "url": "git+https://github.com/fosbu/startupfundingtracker-mcp.git"
   }
 }
