@@ -1,6 +1,9 @@
 # startupfundingtracker-mcp
 
-Official Model Context Protocol (MCP) server for [Startup Funding Tracker](https://startupfundingtracker.com) — query live US SEC Form D startup funding rounds, company websites, LinkedIn pages, and executive profiles directly from Claude Code, Cursor, Cline, or Claude Desktop.
+Official Model Context Protocol (MCP) server for [Startup Funding Tracker](https://startupfundingtracker.com/mcp) — query live US SEC Form D startup funding rounds, company websites, LinkedIn pages, and executive profiles directly from Claude Code, Cursor, Antigravity, or any MCP-compatible client.
+
+- **MCP Documentation & Setup**: [startupfundingtracker.com/mcp](https://startupfundingtracker.com/mcp)
+- **REST API Documentation**: [startupfundingtracker.com/docs/api](https://startupfundingtracker.com/docs/api)
 
 ## Get a Free API Key
 
@@ -15,7 +18,7 @@ claude mcp add --transport http startupfundingtracker \
   --header "Authorization: Bearer sft_live_YOUR_KEY"
 ```
 
-### Cursor / Cline (`mcp.json`)
+### Cursor / Antigravity (`mcp.json`)
 ```json
 {
   "mcpServers": {
@@ -32,7 +35,7 @@ claude mcp add --transport http startupfundingtracker \
 
 ## Option 2: Local stdio via `npx`
 
-### Claude Desktop (`claude_desktop_config.json`)
+For local MCP clients that use `stdio`:
 ```json
 {
   "mcpServers": {
